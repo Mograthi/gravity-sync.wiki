@@ -1,4 +1,4 @@
-Please make sure you've read over the [System Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements) prior to beginning your installation.
+Please make sure you've read over the [System Requirements](https://github.com/Mograthi/gravity-sync/wiki/System-Requirements) prior to beginning your installation.
 
 Prior to making any major changes to your Pi-hole setup, including an install of Gravity Sync, you should take a backup of your configuration through the Pi-hole Teleport function.
 
@@ -6,7 +6,7 @@ In the web interface under Settings > Teleporter > Backup
 Installation Script
 Open an SSH session to each Pi-hole, and execute the following script.
 
-curl -sSL https://raw.githubusercontent.com/vmstan/gs-install/main/gs-install.sh | bash
+`curl -sSL https://raw.githubusercontent.com/vmstan/gs-install/main/gs-install.sh | bash`
 The installer will validate that you have all the necessary components to use Gravity Sync, including an active Pi-hole deployment. It will also add a password-less sudo configuration file for the current user, if it is required.
 
 Make sure you have run the installation script on both Pi-hole before starting the configuration.
