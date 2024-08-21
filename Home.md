@@ -21,12 +21,14 @@ Gravity Sync will not:
 Modify or sync the individual Pi-hole's upstream DNS resolvers.
 Merge query logs, statistics, long-term data, caches, or other resolution information.
 Sync individual Pi-hole DHCP scoping information or leases.
+
 Setup Steps
 [Review System Requirements](https://github.com/vmstan/gravity-sync/wiki/System-Requirements)
 [Install Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Installing)
 [Configure Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Installing#configuration)
 [Engage Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Engaging)
 [Automate Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Automation)
+
 Disclaimer
 Gravity Sync is not developed by or affiliated with the Pi-hole project. This is project an unofficial, community effort, that seeks to implement replication (which is currently not a part of the core Pi-hole product) in a way that provides stability and value to Pi-hole users. The code has been tested across multiple user environments but there always is an element of risk involved with running any arbitrary software you find on the Internet.
 
