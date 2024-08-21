@@ -7,6 +7,7 @@ Installation Script
 Open an SSH session to each Pi-hole, and execute the following script.
 
 `curl -sSL https://raw.githubusercontent.com/vmstan/gs-install/main/gs-install.sh | bash`
+
 The installer will validate that you have all the necessary components to use Gravity Sync, including an active Pi-hole deployment. It will also add a password-less sudo configuration file for the current user, if it is required.
 
 Make sure you have run the installation script on both Pi-hole before starting the configuration.
