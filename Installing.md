@@ -11,7 +11,7 @@ The installer will validate that you have all the necessary components to use Gr
 
 Make sure you have run the installation script on both Pi-hole before starting the configuration.
 
-Configuration
+# Configuration
 If you do not have an existing configuration file, the installer will prompt to create one. It can also be run later by executing gravity-sync config. Each Gravity Sync install requires it's own unique configuration.
 
 The configuration utility will guide you through the process of:
