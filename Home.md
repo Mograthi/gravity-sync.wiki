@@ -26,8 +26,8 @@ Setup Steps
 1. [Review System Requirements](https://github.com/Mograthi/gravity-sync/wiki/System-Requirements)
 1. [Install Gravity Sync](https://github.com/Mograthi/gravity-sync/wiki/Installing)
 1. [Configure Gravity Sync](https://github.com/Mograthi/gravity-sync/wiki/Installing#configuration)
-1. [Engage Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Engaging)
-1. [Automate Gravity Sync](https://github.com/vmstan/gravity-sync/wiki/Automation)
+1. [Engage Gravity Sync](https://github.com/Mograthi/gravity-sync/wiki/Engaging)
+1. [Automate Gravity Sync](https://github.com/Mograthi/gravity-sync/wiki/Automation)
 
 Disclaimer
 Gravity Sync is not developed by or affiliated with the Pi-hole project. This is project an unofficial, community effort, that seeks to implement replication (which is currently not a part of the core Pi-hole product) in a way that provides stability and value to Pi-hole users. The code has been tested across multiple user environments but there always is an element of risk involved with running any arbitrary software you find on the Internet.
