@@ -1,4 +1,4 @@
-Before you Engage in your first sync, make sure that you have [installed and configured](https://github.com/vmstan/gravity-sync/wiki/Installation) Gravity Sync on both of your Pi-hole.
+Before you Engage in your first sync, make sure that you have [installed and configured](https://github.com/Mograthi/gravity-sync/wiki/Installation) Gravity Sync on both of your Pi-hole.
 
 # Dry Run
 Run a comparison between remote and local databases, which will be non-disruptive, and see if everything has been configured correctly. Do this from both Pi-hole.
