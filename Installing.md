@@ -20,6 +20,7 @@ The configuration utility will guide you through the process of:
 * Specifying the SSH username to connect to your remote Pi-hole host.
 * Creating a unique key and pairing it to your remote Pi-hole.
 * Providing details about how each of your two Pi-hole are configured.
+
 The configuration will be saved as `gravity-sync.conf` in `/etc/gravity-sync`. If you need to make adjustments to your settings in the future, you can edit this file or run the configuration tool to generate a new one.
 
 After you're pleased with your configuration of both Gravity Sync instances, proceed to the Execution phase.
