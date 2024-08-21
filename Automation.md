@@ -13,6 +13,7 @@ If you would like to adjust the frequency of automation, you can do so by passin
 * `gravity-sync auto hour` for hourly intervals.
 * `gravity-sync auto half` for half-hour intervals.
 * `gravity-sync auto quad` for quarter-hour intervals.
+
 There is still an element of randomization in each setting to prevent overlap. You can use different frequency options on each Gravity Sync peer if desired.
 
 # Log Redirection
