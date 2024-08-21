@@ -1,18 +1,18 @@
 Before you Engage in your first sync, make sure that you have [installed and configured](https://github.com/vmstan/gravity-sync/wiki/Installation) Gravity Sync on both of your Pi-hole.
 
-Dry Run
+# Dry Run
 Run a comparison between remote and local databases, which will be non-disruptive, and see if everything has been configured correctly. Do this from both Pi-hole.
 
 `gravity-sync compare`
 Assuming Gravity Sync runs successfully, it will indicate if there are changes pending between the two databases.
 
-First Sync
+# First Sync
 You must now pick the Pi-hole instance that currently has the "authoritative" list of settings and run the following command to send all of those settings to its peer for the first time. Do this only from the authoritative Pi-hole.
 
 `gravity-sync push`
 If you do not follow this step, especially if one of your Pi-hole instances is a fresh install, you run the risk of overwriting your current configuration with a default setup or something else less desirable.
 
-Standard Orbit
+# Standard Orbit
 The default command for Gravity Sync is simple.
 
 `gravity-sync`
